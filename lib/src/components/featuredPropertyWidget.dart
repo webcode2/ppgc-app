@@ -22,6 +22,8 @@ class Featuredpropertywidget extends StatelessWidget {
     },
   ];
 
+  Featuredpropertywidget({super.key});
+
   @override
   Widget build(BuildContext context) {
     return SizedBox(

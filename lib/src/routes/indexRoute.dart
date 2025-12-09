@@ -1,4 +1,4 @@
-import 'package:flutter/cupertino.dart';
+import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:ppgc/src/components/appBar.dart';
@@ -151,6 +151,9 @@ final routerProvider = Provider<GoRouter>((ref) {
 
           if (path.startsWith('/home')) {
             appBar = buildDynamicAppBar(path, context);
+          }
+          if (path.startsWith(AppRoutes.booking)) {
+            appBar = AppBar();
           }
 
           return DefaultScreen(appBar: appBar, child: child);

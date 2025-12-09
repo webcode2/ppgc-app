@@ -12,7 +12,6 @@ class DefaultScreen extends StatelessWidget {
   const DefaultScreen({required this.child, this.appBar, super.key});
 
   void _onItemTapped(int index, BuildContext context) {
-    print(index);
     final tab = BottomTab.values[index];
     context.go(tab.path);
   }
